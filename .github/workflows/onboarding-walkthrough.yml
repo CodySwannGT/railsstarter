@@ -29,7 +29,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install mise prerequisite
-        uses: jdx/mise-action@5228313ee0372e111a38da051671ca30fc5a96db # v3
+        uses: jdx/mise-action@a5ec3d509d64a7ab52a24d42140b1d69468bb72d # v5.7.1
         with:
           install: false
       - name: Install native compiler and MySQL headers
